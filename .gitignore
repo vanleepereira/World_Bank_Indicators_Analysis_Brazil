@@ -1,0 +1,20 @@
+# Pastas do Sistema e Python
+__pycache__/
+.venv/
+env/
+.vscode/
+.idea/
+.DS_Store
+
+# Extensões de arquivos que você geralmente não quer no GitHub
+*.pyc
+*.log
+*.tmp
+
+# Arquivos de dados (Opcional - remova o '#' se quiser ignorar)
+# WB_CSC.csv
+# *.csv
+# *.xlsx
+
+# Resultados de imagem deste projeto
+graficos_*.png
